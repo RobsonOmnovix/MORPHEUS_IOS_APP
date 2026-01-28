@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>M1NT - Digital Collectibles</title>
+    <script>
+        // Redirect to index with the path preserved
+        // This allows /card/123 to work with GitHub Pages
+        const path = window.location.pathname;
+        const search = window.location.search;
+        const hash = window.location.hash;
+        
+        // Store the path in sessionStorage so index.html can read it
+        sessionStorage.setItem('m1nt_redirect_path', path + search + hash);
+        
+        // Redirect to index
+        window.location.replace('/MORPHEUS_IOS_APP/' + search + hash);
+    </script>
+</head>
+<body>
+    <p>Redirecionando...</p>
+</body>
+</html>
